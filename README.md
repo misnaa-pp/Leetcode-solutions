@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/misnaa-pp/Leetcode-solutions/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/misnaa-pp/Leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/misnaa-pp/Leetcode-solutions/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/misnaa-pp/Leetcode-solutions/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/misnaa-pp/Leetcode-solutions/tree/master/0704-binary-search) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/misnaa-pp/Leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0520-detect-capital](https://github.com/misnaa-pp/Leetcode-solutions/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/misnaa-pp/Leetcode-solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1528-shuffle-string](https://github.com/misnaa-pp/Leetcode-solutions/tree/master/1528-shuffle-string) |
@@ -141,4 +143,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/misnaa-pp/Leetcode-solutions/tree/master/0002-add-two-numbers) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/misnaa-pp/Leetcode-solutions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
